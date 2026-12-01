@@ -1,0 +1,2 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-11-30,NICEF,NIC ASIA Equity Opportunity Fund,Mutual Fund,22.51,10.0,10.0,9.6,9.6,9.6,0.0,0.0,9.9,600.0,0.0,5939.0,5,9.6,0.4,0.0,4.17,-3.11,0.0,0.0,10.0,9.6
