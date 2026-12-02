@@ -179,3 +179,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-11-26,RSML,Reliance Spinning Mills Limited,Manufacturing and Processing,2711.0,2798.0,2711.0,2765.0,0.4,40291.0,111305371.0,,,,,,35.46,2765.0,0.0,0.0,2762.54,2753.9,456,11.1,87.0,3.21,0.09,2992.6,0.0,5049.0,300.0
 2026-11-27,RSML,Reliance Spinning Mills Limited,Manufacturing and Processing,2715.0,2786.0,2715.0,2770.0,0.18,40349.0,111306539.5,,,,,,37.31,2770.0,0.0,0.0,2758.59,2765.0,452,5.0,71.0,2.62,0.41,2984.85,0.0,5049.0,300.0
 2026-11-30,RSML,Reliance Spinning Mills Limited,Manufacturing and Processing,2720.0,2792.0,2720.0,2755.0,-0.54,29296.0,80749366.7,,,,,,34.63,2755.0,0.0,0.0,2756.33,2770.0,375,-15.0,72.0,2.65,-0.05,2976.85,2902.22,5049.0,300.0
+2026-12-02,RSML,Reliance Spinning Mills Limited,Manufacturing and Processing,2820.0,2848.0,2765.0,2838.0,1.76,69523.0,195237814.5,,,,,,,2838.0,0.0,0.0,2808.25,2789.0,705,49.0,83.0,3.0,1.05,2960.79,2929.64,5049.0,300.0

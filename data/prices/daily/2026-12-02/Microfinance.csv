@@ -1,0 +1,49 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-02,ACLBSL,Aarambha Chautari Laghubitta Bittiya Sanstha Limited,Microfinance,,730.0,740.0,720.0,732.0,732.0,0.0,0.0,726.89,1989.0,721.0,1445791.1,62,11.0,20.0,1.53,2.78,0.7,892.41,922.44,1095.0,700.0
+2026-12-02,ALBSL,Asha Laghubitta Bittiya Sanstha Limited,Microfinance,,1119.0,1119.0,1060.2,1090.0,1090.0,0.0,0.0,1079.62,5709.0,1093.0,6163549.2,74,-3.0,58.8,-0.27,5.55,0.95,1124.43,1132.33,1334.0,1010.0
+2026-12-02,ANLB,Aatmanirbhar Laghubitta Bittiya Sanstha Limited,Microfinance,,4594.0,4594.0,4510.0,4548.0,4548.0,0.0,0.0,4549.75,551.0,4594.0,2506914.1,22,-46.0,84.0,-1.0,1.86,-0.04,5414.47,5712.81,7560.0,4502.0
+2026-12-02,AVYAN,Aviyan Laghubitta Bittiya Sanstha Limited,Microfinance,,940.0,958.9,940.0,941.0,941.0,0.0,0.0,944.32,650.0,940.0,613811.0,19,1.0,18.9,0.11,2.01,-0.35,1040.0,1066.33,1366.0,906.0
+2026-12-02,CBBL,Chhimek Laghubitta Bittiya Sanstha Limited,Microfinance,,990.0,992.0,987.0,988.0,988.0,0.0,0.0,988.53,23775.0,989.0,23502224.9,207,-1.0,5.0,-0.1,0.51,-0.05,942.6,936.55,1054.0,882.0
+2026-12-02,CYCL,CYC Nepal Laghubitta Bittiya Sanstha Limited,Microfinance,,1088.0,1088.0,1043.2,1044.0,1044.0,0.0,0.0,1050.93,2731.0,1079.9,2870078.1,66,-35.9,44.8,-3.32,4.29,-0.66,1410.15,1457.08,1768.4,1043.2
+2026-12-02,DDBL,Deprosc Laghubitta Bittiya Sanstha Limited,Microfinance,,870.0,872.6,865.0,870.0,870.0,0.0,0.0,869.54,4011.0,869.0,3487715.9,49,1.0,7.6,0.12,0.88,0.05,846.25,848.65,927.0,794.5
+2026-12-02,DLBS,Dhaulagiri Laghubitta Bittiya Sanstha Limited,Microfinance,,980.0,980.0,970.0,970.0,970.0,0.0,0.0,974.17,326.0,985.0,317580.0,12,-15.0,10.0,-1.52,1.03,-0.43,1151.75,1210.12,1495.0,927.0
+2026-12-02,FMDBL,First Microfinance Laghubitta Bittiya Sanstha Limited,Microfinance,,674.9,675.0,665.0,665.0,665.0,0.0,0.0,666.91,6528.0,675.1,4353572.0,59,-10.1,10.0,-1.5,1.5,-0.29,750.3,773.84,982.0,665.0
+2026-12-02,FOWAD,Forward Microfinance Laghubitta Bittiya Sanstha Limited,Microfinance,,808.5,825.0,779.0,789.9,789.9,0.0,0.0,791.17,1477.0,785.0,1168565.3,38,4.9,46.0,0.62,5.91,-0.16,931.87,990.88,1364.0,779.0
+2026-12-02,GBLBS,Grameen Bikas Laghubitta Bittiya Sanstha Limited,Microfinance,,612.0,620.0,610.5,612.3,612.3,0.0,0.0,613.71,1316.0,612.0,807637.2,29,0.3,9.5,0.05,1.56,-0.23,704.35,728.47,868.0,607.1
+2026-12-02,GILB,Global IME Laghubitta Bittiya Sanstha Limited,Microfinance,,1005.0,1015.0,1000.1,1015.0,1015.0,0.0,0.0,1006.21,503.0,1005.0,506121.3,17,10.0,14.9,1.0,1.49,0.87,1102.94,1117.51,1313.8,1000.0
+2026-12-02,GLBSL,Gurans Laghubitta Bittiya Sanstha Limited,Microfinance,,1336.0,1350.0,1335.0,1340.0,1340.0,0.0,0.0,1342.14,278.0,1330.0,373115.0,10,10.0,15.0,0.75,1.12,-0.16,1679.43,1738.96,2222.0,1255.0
+2026-12-02,GMFBS,Ganapati Laghubitta Bittiya Sanstha Limited,Microfinance,,956.0,956.0,893.5,915.0,915.0,0.0,0.0,916.15,993.0,928.7,909732.2,20,-13.7,62.5,-1.48,6.99,-0.13,1149.22,1227.49,1664.0,893.5
+2026-12-02,HLBSL,Himalayan Laghubitta Bittiya Sanstha Limited (Former Civil Laghubitta),Microfinance,,835.0,851.9,833.2,850.0,850.0,0.0,0.0,835.59,551.0,852.9,460412.8,9,-2.9,18.7,-0.34,2.24,1.69,873.46,887.85,1005.0,830.0
+2026-12-02,ILBS,Infinity Laghubitta Bittiya Sanstha Limited,Microfinance,,898.0,900.0,880.1,900.0,900.0,0.0,0.0,890.19,2050.0,905.1,1824893.2,25,-5.1,19.9,-0.56,2.26,1.09,903.63,923.57,1138.0,800.0
+2026-12-02,JBLB,Jeevan Bikas Laghubitta Bittiya Sanstha Limited,Microfinance,,1262.5,1264.9,1251.0,1255.9,1255.9,0.0,0.0,1255.75,4251.0,1262.5,5338210.0,90,-6.6,13.9,-0.52,1.11,0.01,1267.93,1285.66,1644.0,1187.5
+2026-12-02,JSLBB,Janautthan Samudayic Laghubitta Bittiya Sanstha Limited,Microfinance,,825.0,825.0,820.0,820.0,820.0,0.0,0.0,822.43,210.0,820.0,172709.3,5,0.0,5.0,0.0,0.61,-0.3,981.63,1034.55,1303.0,792.0
+2026-12-02,KMCDB,Kalika Laghubitta Bittiya Sanstha Limited,Microfinance,,735.0,750.0,735.0,748.0,748.0,0.0,0.0,740.56,885.0,739.9,655395.5,24,8.1,15.0,1.09,2.04,0.99,801.68,839.64,1189.3,721.0
+2026-12-02,LLBS,Laxmi Laghubitta Bittiya Sanstha Limited,Microfinance,,781.0,789.0,770.3,780.0,780.0,0.0,0.0,774.03,608.0,781.9,470608.8,17,-1.9,18.7,-0.24,2.43,0.77,874.73,908.88,1081.9,768.1
+2026-12-02,MATRI,Matribhumi Laghubitta Bittiya Sanstha Limited,Microfinance,,680.0,680.0,665.2,665.2,665.2,0.0,0.0,670.14,457.0,680.0,306253.8,13,-14.8,14.8,-2.18,2.22,-0.74,784.83,838.62,1048.5,665.2
+2026-12-02,MERO,Mero Microfinance Laghubitta Bittiya Sanstha Limited,Microfinance,,588.0,590.0,581.0,582.0,582.0,0.0,0.0,583.63,3396.0,584.9,1982008.2,32,-2.9,9.0,-0.5,1.55,-0.28,649.11,678.49,860.0,571.1
+2026-12-02,MLBBL,Mithila Laghubitta Bittiya Sanstha Limited,Microfinance,,890.0,914.0,890.0,899.0,899.0,0.0,0.0,897.43,1550.0,898.0,1391024.0,36,1.0,24.0,0.11,2.7,0.17,1042.66,1122.99,1661.0,890.0
+2026-12-02,MLBS,Manushi Laghubitta Bittiya Sanstha Limited,Microfinance,,881.7,916.0,881.7,899.9,899.9,0.0,0.0,899.4,458.0,908.9,411924.6,8,-9.0,34.3,-0.99,3.89,0.06,1093.37,1191.43,1609.0,851.0
+2026-12-02,MLBSL,Mahila Laghubitta Bittiya Sanstha Limited,Microfinance,,1000.0,1005.0,980.2,980.2,980.2,0.0,0.0,985.63,842.0,980.0,829898.9,25,0.2,24.8,0.02,2.53,-0.55,1372.36,1533.38,2031.0,970.0
+2026-12-02,MSLB,Mahuli Laghubitta Bittiya Sanstha Limited,Microfinance,,1130.0,1159.9,1130.0,1150.0,1150.0,0.0,0.0,1146.59,378.0,1150.0,433412.9,18,0.0,29.9,0.0,2.65,0.3,1215.47,1242.67,1511.9,1089.9
+2026-12-02,NADEP,NADEP Laghubitta Bittiya Sanstha Limited,Microfinance,,590.0,606.0,589.8,606.0,606.0,0.0,0.0,590.65,2238.0,608.0,1321869.2,29,-2.0,16.2,-0.33,2.75,2.53,703.57,727.59,871.0,579.1
+2026-12-02,NESDO,Nesdo Sambridha Laghubitta Bittiya Sanstha Limited,Microfinance,,1182.2,1198.9,1182.2,1198.9,1198.9,0.0,0.0,1189.78,583.0,1198.9,693643.5,16,0.0,16.7,0.0,1.41,0.76,1413.08,1462.79,1682.0,1175.2
+2026-12-02,NICLBSL,NIC Asia Laghubitta Bittiya Sanstha Limited,Microfinance,,482.3,487.0,481.2,487.0,487.0,0.0,0.0,483.13,4019.0,483.8,1941683.9,68,3.2,5.8,0.66,1.21,0.8,533.19,551.61,679.0,481.2
+2026-12-02,NMBMF,NMB Laghubitta Bittiya Sanstha Limited,Microfinance,,582.0,592.9,576.1,592.9,592.9,0.0,0.0,578.85,2206.0,581.5,1276941.6,25,11.4,16.8,1.96,2.92,2.37,609.78,627.84,750.0,570.0
+2026-12-02,NMFBS,National Laghubitta Bittiya Sanstha Limited,Microfinance,,1200.0,1205.0,1190.1,1205.0,1205.0,0.0,0.0,1203.73,4017.0,1198.0,4835388.1,46,7.0,14.9,0.58,1.25,0.11,1146.2,1145.27,1336.9,1051.9
+2026-12-02,NMLBBL,Nerude Mirmire Laghubitta Bittiya Sanstha Limited,Microfinance,,452.1,457.0,451.3,451.3,451.3,0.0,0.0,453.36,10042.0,457.9,4552614.1,75,-6.6,5.7,-1.44,1.26,-0.46,519.29,554.12,697.6,451.3
+2026-12-02,NUBL,Nirdhan Utthan Laghubitta Bittiya Sanstha Limited,Microfinance,,617.8,617.8,592.0,600.0,600.0,0.0,0.0,596.79,5497.0,600.0,3280562.7,35,0.0,25.8,0.0,4.36,0.53,611.65,637.24,785.0,555.1
+2026-12-02,RSDC,RSDC Laghubitta Bittiya Sanstha Limited,Microfinance,,580.6,597.8,580.6,590.0,590.0,0.0,0.0,589.27,3537.0,594.0,2084265.2,31,-4.0,17.2,-0.67,2.96,0.12,634.81,650.58,763.0,560.5
+2026-12-02,SHLB,Shrijanshil Laghubitta Bittiya Sanstha Limited,Microfinance,,1200.0,1200.0,1169.0,1169.0,1169.0,0.0,0.0,1180.56,400.0,1205.1,472225.5,18,-36.1,31.0,-3.0,2.65,-0.99,1374.48,1434.85,1739.9,1169.0
+2026-12-02,SKBBL,Sana Kisan Bikas Laghubitta Bittiya Sanstha Limited,Microfinance,,744.0,746.0,740.0,746.0,746.0,0.0,0.0,743.96,7653.0,744.0,5693561.6,79,2.0,6.0,0.27,0.81,0.27,755.59,762.56,899.0,735.0
+2026-12-02,SLBBL,Swarojgar Laghubitta Bittiya Sanstha Limited,Microfinance,,814.0,823.0,810.4,813.0,813.0,0.0,0.0,814.36,1183.0,814.0,963387.7,20,-1.0,12.6,-0.12,1.55,-0.17,812.7,819.63,960.0,761.9
+2026-12-02,SLBSL,Samudayik Laghubitta Bittiya Sanstha Limited,Microfinance,,754.9,754.9,740.0,748.9,748.9,0.0,0.0,741.79,1095.0,762.0,812261.5,28,-13.1,14.9,-1.72,2.01,0.95,995.74,1095.58,1465.0,730.0
+2026-12-02,SMATA,Samata Gharelu Laghubitta Bittiya Sanstha Limited,Microfinance,,590.0,590.0,574.0,584.0,584.0,0.0,0.0,578.97,2829.0,585.0,1637919.2,45,-1.0,16.0,-0.17,2.79,0.86,712.27,739.75,909.9,574.0
+2026-12-02,SMB,Support Laghubitta Bittiya Sanstha Limited,Microfinance,,1740.0,1740.0,1725.0,1740.0,1740.0,0.0,0.0,1730.33,156.0,1730.0,269932.0,7,10.0,15.0,0.58,0.87,0.56,1797.44,1809.4,2170.0,1699.0
+2026-12-02,SMFBS,Swabhimaan Laghubitta Bittiya Sanstha Limited,Microfinance,,1349.3,1405.0,1349.3,1389.0,1389.0,0.0,0.0,1376.56,160.0,1391.0,220249.0,13,-2.0,55.7,-0.14,4.13,0.9,1457.71,1523.79,1790.0,1275.0
+2026-12-02,SMPDA,Sampada Laghubitta Bittiya Sanstha Limited,Microfinance,,675.0,680.0,671.1,671.3,671.3,0.0,0.0,675.4,725.0,675.0,489663.1,31,-3.7,8.9,-0.55,1.33,-0.61,757.36,794.41,950.0,670.6
+2026-12-02,SWASTIK,Swastik Laghubitta Bittiya Sanstha Limited,Microfinance,,1370.0,1370.0,1315.1,1327.0,1327.0,0.0,0.0,1330.95,356.0,1336.0,473817.0,21,-9.0,54.9,-0.67,4.17,-0.3,1920.69,2164.79,3400.0,986.9
+2026-12-02,SWBBL,Swabalamban Laghubitta Bittiya Sanstha Limited,Microfinance,,679.0,680.0,674.2,676.2,676.2,0.0,0.0,677.55,3752.0,674.0,2542184.6,26,2.2,5.8,0.33,0.86,-0.2,696.65,714.58,823.0,630.5
+2026-12-02,SWMF,Suryodaya Womi Laghubitta Bittiya Sanstha Limited,Microfinance,,585.0,590.0,585.0,589.7,589.7,0.0,0.0,587.25,2881.0,592.7,1691866.9,31,-3.0,5.0,-0.51,0.85,0.42,616.39,637.03,754.0,571.1
+2026-12-02,ULBSL,Upakar Laghubitta Bittiya Sanstha Limited,Microfinance,,2385.0,2440.0,2385.0,2440.0,2440.0,0.0,0.0,2404.29,226.0,2444.9,543370.0,11,-4.9,55.0,-0.2,2.31,1.46,2701.41,2836.93,3932.0,2310.0
+2026-12-02,USLB,Unnati Sahakarya Laghubitta Bittiya Sanstha Limited,Microfinance,,820.1,858.0,820.1,839.9,839.9,0.0,0.0,836.15,901.0,844.9,753368.0,26,-5.0,37.9,-0.59,4.62,0.45,1109.05,1197.92,1649.9,820.1
+2026-12-02,VLBS,Vijaya Laghubitta Bittiya Sanstha Limited,Microfinance,,593.0,603.0,593.0,595.0,595.0,0.0,0.0,595.79,2444.0,604.0,1456109.0,37,-9.0,10.0,-1.49,1.69,-0.13,650.05,683.22,876.0,576.1

@@ -1,4 +1,5 @@
-date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,adj_open,adj_high,adj_low,adj_close,adjustments
-2026-06-09,ADBLB86,4% Agricultural Bond 2086,Corporate Debentures,1000.0,1000.1,1000.0,1000.0,0.0,570000.0,570000020.0,1000.0,1000.1,1000.0,1000.0,
-2026-07-27,ADBLB86,4% Agricultural Bond 2086,Corporate Debentures,1010.0,1010.0,1010.0,1010.0,1.0,50.0,50500.0,1010.0,1010.0,1010.0,1010.0,
-2026-10-06,ADBLB86,4% Agricultural Bond 2086,Corporate Debentures,1010.0,1010.0,1010.0,1010.0,0.0,150.0,151500.0,1010.0,1010.0,1010.0,1010.0,
+date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,adj_open,adj_high,adj_low,adj_close,adjustments,confidence,ltp,close_ltp,close_ltp_pct,vwap,prev_close,transactions,change,range,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-06-09,ADBLB86,4% Agricultural Bond 2086,Corporate Debentures,1000.0,1000.1,1000.0,1000.0,0.0,570000.0,570000020.0,1000.0,1000.1,1000.0,1000.0,,,,,,,,,,,,,,,,
+2026-07-27,ADBLB86,4% Agricultural Bond 2086,Corporate Debentures,1010.0,1010.0,1010.0,1010.0,1.0,50.0,50500.0,1010.0,1010.0,1010.0,1010.0,,,,,,,,,,,,,,,,
+2026-10-06,ADBLB86,4% Agricultural Bond 2086,Corporate Debentures,1010.0,1010.0,1010.0,1010.0,0.0,150.0,151500.0,1010.0,1010.0,1010.0,1010.0,,,,,,,,,,,,,,,,
+2026-12-02,ADBLB86,4% Agricultural Bond 2086,Corporate Debentures,1040.0,1040.0,1040.0,1040.0,2.97,51.0,53040.0,,,,,,,1040.0,0.0,0.0,1040.0,1010.0,2,30.0,0.0,0.0,0.0,0.0,0.0,1040.0,1000.0
