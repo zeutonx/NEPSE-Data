@@ -1994,3 +1994,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-11-27,CORBL,Corporate Development Bank Limited,Development Bank,680.0,690.0,670.1,674.9,-1.33,7469.0,5036546.2,,,,,,27.24,674.9,0.0,0.0,674.33,684.0,100,-9.1,19.9,2.97,0.08,1217.57,1451.88,3183.0,670.1
 2026-11-30,CORBL,Corporate Development Bank Limited,Development Bank,674.1,680.0,661.6,662.5,-1.84,7730.0,5162004.2,,,,,,30.87,662.5,0.0,0.0,667.79,674.9,95,-12.4,18.4,2.78,-0.8,1206.01,1446.34,3183.0,661.6
 2026-12-02,CORBL,Corporate Development Bank Limited,Development Bank,645.0,665.0,645.0,659.0,0.41,6521.0,4266598.9,,,,,,,659.0,0.0,0.0,654.29,656.3,102,2.7,20.0,3.1,0.72,1182.67,1435.65,3183.0,645.0
+2026-12-03,CORBL,Corporate Development Bank Limited,Development Bank,659.1,665.0,650.0,652.0,-1.06,3843.0,2509367.0,,,,,,30.73,652.0,0.0,0.0,652.97,659.0,55,-7.0,15.0,2.31,-0.15,1170.75,1430.32,3183.0,645.0

@@ -148,3 +148,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-11-27,PCIL,Palpa Cements Industries Limited,Manufacturing and Processing,524.0,525.0,511.0,511.1,-2.46,20972.0,10842970.8,,,,,,29.05,511.1,0.0,0.0,517.02,524.0,293,-12.9,14.0,2.74,-1.16,648.95,0.0,1280.0,300.0
 2026-11-30,PCIL,Palpa Cements Industries Limited,Manufacturing and Processing,505.0,519.0,499.0,517.0,1.15,53875.0,27162876.0,,,,,,37.36,517.0,0.0,0.0,504.18,511.1,539,5.9,20.0,4.01,2.48,646.5,0.0,1280.0,300.0
 2026-12-02,PCIL,Palpa Cements Industries Limited,Manufacturing and Processing,521.0,535.0,521.0,524.9,-0.02,7618.0,4005018.6,,,,,,,524.9,0.0,0.0,525.73,525.0,235,-0.1,14.0,2.69,-0.16,641.25,0.0,1280.0,300.0
+2026-12-03,PCIL,Palpa Cements Industries Limited,Manufacturing and Processing,515.0,520.0,510.7,515.0,-1.89,9461.0,4875235.7,,,,,,32.48,515.0,0.0,0.0,515.3,524.9,291,-9.9,9.3,1.82,-0.06,638.54,0.0,1280.0,300.0

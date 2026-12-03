@@ -1395,3 +1395,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-11-27,NABBC,Narayani Development Bank Limited,Development Bank,637.0,637.6,612.0,615.0,-0.66,6631.0,4148109.6,,,,,,27.99,615.0,0.0,0.0,625.56,619.1,34,-4.1,25.6,4.18,-1.72,764.3,935.95,1835.0,612.0
 2026-11-30,NABBC,Narayani Development Bank Limited,Development Bank,616.0,620.0,602.5,603.0,-1.95,2259.0,1367321.5,,,,,,26.23,603.0,0.0,0.0,605.28,615.0,25,-12.0,17.5,2.9,-0.38,761.33,930.41,1835.0,602.5
 2026-12-02,NABBC,Narayani Development Bank Limited,Development Bank,610.0,643.9,610.0,625.0,2.46,73671.0,45825070.3,,,,,,,625.0,0.0,0.0,622.02,610.0,172,15.0,33.9,5.56,0.48,755.79,920.95,1835.0,595.0
+2026-12-03,NABBC,Narayani Development Bank Limited,Development Bank,625.0,640.0,615.2,628.9,0.62,3135.0,1951305.7,,,,,,39.95,628.9,0.0,0.0,622.43,625.0,57,3.9,24.8,4.03,1.03,753.18,917.11,1835.0,595.0

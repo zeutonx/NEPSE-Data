@@ -1,0 +1,5 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-03,HEIP,Himalayan Everest Insurance Limited Promoter,Promoter Share,45.5,309.0,309.0,309.0,309.0,309.0,0.0,0.0,309.0,614.0,300.0,189726.0,1,9.0,0.0,3.0,0.0,0.0,322.59,322.87,378.0,288.0
+2026-12-03,HIDCLP,Hydroelectricity Investment and Development Company Limited Promoter Share,Promoter Share,29.01,185.5,186.5,182.6,184.0,184.0,0.0,0.0,183.44,147739.0,185.0,27101126.0,207,-1.0,3.9,-0.54,2.14,0.3,189.78,195.85,230.6,174.4
+2026-12-03,KBLPO,Kumari Bank Limited Promotor Share,Promoter Share,28.03,100.0,100.0,100.0,100.0,100.0,0.0,0.0,100.0,39412.0,100.0,3941200.0,1,0.0,0.0,0.0,0.0,0.0,107.26,114.66,105.0,100.0
+2026-12-03,NIMBPO,Nepal Investment Mega Bank Ltd. Promoter Share,Promoter Share,29.3,158.0,168.3,156.3,157.1,157.1,0.0,0.0,160.44,26145.0,158.7,4194718.6,34,-1.6,12.0,-1.01,7.68,-2.13,147.12,150.87,174.9,134.1
