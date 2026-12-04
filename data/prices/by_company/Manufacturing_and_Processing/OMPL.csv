@@ -357,3 +357,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-11-30,OMPL,Om Megashree Pharmaceuticals Limited,Manufacturing and Processing,650.0,668.0,638.1,645.0,-3.01,4858.0,3140157.1,,,,,,32.85,645.0,0.0,0.0,646.39,665.0,99,-20.0,29.9,4.69,-0.22,924.02,1031.96,1575.9,638.1
 2026-12-02,OMPL,Om Megashree Pharmaceuticals Limited,Manufacturing and Processing,640.1,659.0,640.1,650.0,1.4,2600.0,1692672.0,,,,,,,650.0,0.0,0.0,651.03,641.0,67,9.0,18.9,2.95,-0.16,915.07,1024.64,1575.9,637.0
 2026-12-03,OMPL,Om Megashree Pharmaceuticals Limited,Manufacturing and Processing,655.0,655.1,641.0,649.8,-0.03,1384.0,896043.0,,,,,,33.03,649.8,0.0,0.0,647.43,650.0,38,-0.2,14.1,2.2,0.36,910.61,1021.25,1575.9,637.0
+2026-12-04,OMPL,Om Megashree Pharmaceuticals Limited,Manufacturing and Processing,643.0,655.0,637.0,643.0,-1.05,2038.0,1305458.8,,,,,,32.71,643.0,0.0,0.0,640.56,649.8,53,-6.8,18.0,2.83,0.38,906.01,1017.84,1575.9,637.0

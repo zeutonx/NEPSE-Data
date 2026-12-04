@@ -1,0 +1,3 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-04,BBC,Bishal Bazar Company Limited,Trading,32.82,3735.0,3748.0,3601.0,3690.0,3690.0,0.0,0.0,3676.05,663.0,3735.0,2437218.0,46,-45.0,147.0,-1.2,4.08,0.38,4123.94,4370.99,5600.0,3601.0
+2026-12-04,STC,Salt Trading Corporation Limited,Trading,24.37,5800.0,5810.0,5728.0,5799.0,5799.0,0.0,0.0,5800.07,1265.0,5848.0,7337085.0,19,-49.0,82.0,-0.84,1.43,-0.02,5398.18,5561.98,6335.9,5000.1
