@@ -614,3 +614,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-02,SARBTM,Sarbottam Cement Limited,Manufacturing and Processing,803.5,808.9,799.0,807.0,1.09,6789.0,5452847.3,,,,,,,807.0,0.0,0.0,803.19,798.3,79,8.7,9.9,1.24,0.47,807.95,827.57,942.4,750.0
 2026-12-03,SARBTM,Sarbottam Cement Limited,Manufacturing and Processing,802.5,805.0,796.0,799.9,-0.88,30596.0,24485742.7,,,,,,41.2,799.9,0.0,0.0,800.29,807.0,191,-7.1,9.0,1.13,-0.05,807.41,827.26,942.4,750.0
 2026-12-04,SARBTM,Sarbottam Cement Limited,Manufacturing and Processing,760.0,760.0,734.0,739.0,-2.07,42886.0,31602606.6,,,,,,30.17,739.0,0.0,0.0,736.9,754.62,181,-15.62,26.0,3.54,0.28,806.32,826.56,942.4,734.0
+2026-12-07,SARBTM,Sarbottam Cement Limited,Manufacturing and Processing,738.0,744.0,730.0,730.0,-1.22,8549.0,6290903.9,,,,,,23.69,730.0,0.0,0.0,735.86,739.0,105,-9.0,14.0,1.92,-0.8,805.17,825.83,942.4,730.0

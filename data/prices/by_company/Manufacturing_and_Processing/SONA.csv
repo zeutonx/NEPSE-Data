@@ -704,3 +704,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-02,SONA,Sonapur Minerals and Oil Limited,Manufacturing and Processing,425.0,434.0,422.0,422.0,-1.86,38060.0,16248335.2,,,,,,,422.0,0.0,0.0,426.91,430.0,207,-8.0,12.0,2.84,-1.16,423.47,432.0,510.0,380.0
 2026-12-03,SONA,Sonapur Minerals and Oil Limited,Manufacturing and Processing,422.0,429.0,420.4,425.0,0.71,13585.0,5752911.5,,,,,,25.79,425.0,0.0,0.0,423.48,422.0,153,3.0,8.6,2.05,0.36,423.12,432.04,510.0,380.0
 2026-12-04,SONA,Sonapur Minerals and Oil Limited,Manufacturing and Processing,421.0,425.0,415.1,416.6,-1.98,64269.0,27081155.4,,,,,,32.06,416.6,0.0,0.0,421.37,425.0,258,-8.4,9.9,2.38,-1.15,422.74,432.04,510.0,380.0
+2026-12-07,SONA,Sonapur Minerals and Oil Limited,Manufacturing and Processing,416.0,427.0,416.0,418.0,0.34,45526.0,19299196.4,,,,,,30.3,418.0,0.0,0.0,423.92,416.6,198,1.4,11.0,2.64,-1.42,422.48,432.02,510.0,380.0

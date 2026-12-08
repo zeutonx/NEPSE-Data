@@ -66,3 +66,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-02,MEPDL,Mount Everest Power Development Limited,Hydropower,561.0,575.0,561.0,570.0,1.1,4922.0,2799930.9,,,,,,,570.0,0.0,0.0,568.86,563.8,207,6.2,14.0,2.5,0.2,0.0,0.0,855.0,300.0
 2026-12-03,MEPDL,Mount Everest Power Development Limited,Hydropower,565.0,570.0,557.4,570.0,0.0,8521.0,4797046.8,,,,,,28.25,570.0,0.0,0.0,562.97,570.0,190,0.0,12.6,2.26,1.23,0.0,0.0,855.0,300.0
 2026-12-04,MEPDL,Mount Everest Power Development Limited,Hydropower,555.1,569.9,555.1,565.0,-0.88,5310.0,2991529.5,,,,,,20.86,565.0,0.0,0.0,563.38,570.0,168,-5.0,14.8,2.67,0.29,0.0,0.0,855.0,300.0
+2026-12-07,MEPDL,Mount Everest Power Development Limited,Hydropower,552.1,560.1,552.1,556.1,-1.58,3751.0,2093246.5,,,,,,23.22,556.1,0.0,0.0,558.05,565.0,148,-8.9,8.0,1.45,-0.35,0.0,0.0,855.0,300.0
