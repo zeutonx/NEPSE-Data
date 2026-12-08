@@ -1705,3 +1705,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-03,JOSHI,Joshi Hydropower Development Company Limited,Hydropower,250.9,253.0,250.0,253.0,0.4,11788.0,2960070.3,,,,,,35.34,253.0,0.0,0.0,251.11,252.0,65,1.0,3.0,1.2,0.75,265.69,275.02,332.5,245.0
 2026-12-04,JOSHI,Joshi Hydropower Development Company Limited,Hydropower,265.0,265.0,251.0,252.0,-0.4,4308.0,1085936.4,,,,,,29.2,252.0,0.0,0.0,252.07,253.0,30,-1.0,14.0,5.58,-0.03,265.39,274.82,332.5,245.0
 2026-12-07,JOSHI,Joshi Hydropower Development Company Limited,Hydropower,255.0,255.0,248.1,248.1,-1.55,12958.0,3228919.2,,,,,,29.8,248.1,0.0,0.0,249.18,252.0,65,-3.9,6.9,2.78,-0.44,265.1,274.59,332.5,245.0
+2026-12-08,JOSHI,Joshi Hydropower Development Company Limited,Hydropower,248.0,250.9,246.8,250.0,0.77,8415.0,2087221.0,,,,,,34.26,250.0,0.0,0.0,248.04,248.1,42,1.9,4.1,1.66,0.79,264.82,274.37,332.5,245.0
