@@ -723,3 +723,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-04,ULHC,Upper Lohore Khola Hydropower Company Limited,Hydropower,325.1,330.0,324.0,325.0,-1.52,4889.0,1588190.5,,,,,,22.55,325.0,0.0,0.0,324.85,330.0,44,-5.0,6.0,1.85,0.05,361.48,415.33,599.0,260.0
 2026-12-07,ULHC,Upper Lohore Khola Hydropower Company Limited,Hydropower,325.0,328.0,315.0,319.0,-1.85,5081.0,1615190.0,,,,,,22.28,319.0,0.0,0.0,317.89,325.0,53,-6.0,13.0,4.13,0.35,360.24,414.15,599.0,260.0
 2026-12-08,ULHC,Upper Lohore Khola Hydropower Company Limited,Hydropower,313.1,318.6,310.0,318.6,-0.13,8280.0,2581956.7,,,,,,25.03,318.6,0.0,0.0,311.83,319.0,62,-0.4,8.6,2.77,2.12,359.04,412.84,599.0,260.0
+2026-12-09,ULHC,Upper Lohore Khola Hydropower Company Limited,Hydropower,309.4,320.0,309.4,313.2,-1.69,3811.0,1196279.8,,,,,,21.69,313.2,0.0,0.0,313.9,318.6,54,-5.4,10.6,3.43,-0.22,357.77,411.48,599.0,260.0

@@ -1,0 +1,2 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-09,HBLD86,Himalayan Bank Limited Bond 2086,Government Bonds,40.25,1175.0,1175.0,1152.0,1152.0,1152.0,0.0,0.0,1164.55,55.0,1143.0,64050.0,2,9.0,23.0,0.79,2.0,-1.09,1150.04,1133.69,1220.0,1112.4
