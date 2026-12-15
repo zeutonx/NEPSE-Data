@@ -1,0 +1,8 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-15,CHDC,CEDB Holdings Limited,Investment,,2181.1,2190.0,2170.1,2190.0,2190.0,0.0,0.0,2177.7,11434.0,2194.9,24899767.0,119,-4.9,19.9,-0.22,0.92,0.56,2232.57,2277.28,2717.0,1967.0
+2026-12-15,CIT,Citizen Investment Trust,Investment,,1700.0,1709.0,1699.0,1701.0,1701.0,0.0,0.0,1700.08,1552.0,1699.0,2638529.3,58,2.0,10.0,0.12,0.59,0.05,1711.57,1738.06,1913.0,1621.1
+2026-12-15,ENL,Emerging Nepal Limited,Investment,,495.2,497.0,485.0,485.0,485.0,0.0,0.0,491.07,28964.0,495.0,14223493.6,160,-10.0,12.0,-2.02,2.47,-1.25,666.71,746.96,995.0,455.0
+2026-12-15,HATHY,Hathway Investment Nepal Limited,Investment,,430.0,430.0,411.5,412.7,412.7,0.0,0.0,413.53,68352.0,415.0,28265746.1,314,-2.3,18.5,-0.55,4.5,-0.2,572.42,667.35,1008.0,385.0
+2026-12-15,HIDCL,Hydroelectricity Investment and Development Company Limited,Investment,,235.0,243.0,235.0,239.5,239.5,0.0,0.0,238.8,29811.0,239.0,7118733.4,139,0.5,8.0,0.21,3.4,0.29,252.15,260.03,307.0,232.6
+2026-12-15,NIFRA,Nepal Infrastructure Bank Limited,Investment,,237.1,240.0,237.0,239.0,239.0,0.0,0.0,238.62,21002.0,239.0,5011541.6,203,0.0,3.0,0.0,1.27,0.16,247.44,254.91,299.0,229.9
+2026-12-15,NRN,NRN Infrastructure and Development Limited,Investment,,1345.0,1374.9,1345.0,1366.0,1366.0,0.0,0.0,1363.16,53949.0,1345.0,73540997.4,246,21.0,29.9,1.56,2.22,0.21,1394.84,1423.65,1694.9,1280.0

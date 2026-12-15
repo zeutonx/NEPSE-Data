@@ -1,0 +1,14 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-15,HEI,Himalayan Everest Insurance Limited,Non-Life Insurance,,416.0,418.8,412.3,416.5,416.5,0.0,0.0,416.51,11068.0,413.0,4609932.5,52,3.5,6.5,0.85,1.58,0.0,485.91,502.47,596.0,395.0
+2026-12-15,IGI,IGI Prudential Insurance Limited,Non-Life Insurance,,367.0,372.0,367.0,370.0,370.0,0.0,0.0,369.12,6248.0,369.0,2306258.1,27,1.0,5.0,0.27,1.36,0.24,409.68,421.53,501.0,355.1
+2026-12-15,NICL,Nepal Insurance Company Limited,Non-Life Insurance,,419.0,419.0,407.1,410.0,410.0,0.0,0.0,409.1,2775.0,410.0,1135239.3,34,0.0,11.9,0.0,2.92,0.22,470.92,483.33,575.0,406.0
+2026-12-15,NIL,Neco Insurance Limited,Non-Life Insurance,,524.0,524.0,511.1,523.6,523.6,0.0,0.0,514.84,2199.0,524.0,1132135.6,32,-0.4,12.9,-0.08,2.52,1.67,568.44,589.78,685.0,502.8
+2026-12-15,NLG,NLG Insurance Company Limited,Non-Life Insurance,,477.1,477.1,471.0,476.4,476.4,0.0,0.0,474.09,1693.0,479.5,802637.0,20,-3.1,6.1,-0.65,1.3,0.48,541.21,570.09,759.0,470.0
+2026-12-15,NMIC,Nepal Micro Insurance Company Limited,Non-Life Insurance,,651.0,667.0,641.5,664.0,664.0,0.0,0.0,659.02,2409.0,652.2,1587572.0,50,11.8,25.5,1.81,3.98,0.75,845.67,945.41,1525.0,641.3
+2026-12-15,PRIN,Prabhu Insurance Company Limited,Non-Life Insurance,,595.0,599.5,586.0,590.0,590.0,0.0,0.0,590.65,19115.0,595.0,11290259.3,85,-5.0,13.5,-0.84,2.3,-0.11,633.66,653.95,794.9,564.4
+2026-12-15,RBCL,Rastriya Beema Company Limited,Non-Life Insurance,,14450.0,14500.0,14401.0,14401.0,14401.0,0.0,0.0,14477.83,180.0,14370.1,2606010.0,8,30.9,99.0,0.22,0.69,-0.53,14174.98,14557.62,16261.0,13106.0
+2026-12-15,SALICO,Sagarmatha Lumbini Insurance Company Limited,Non-Life Insurance,,481.0,488.0,479.0,485.0,485.0,0.0,0.0,481.9,4217.0,488.0,2032178.1,25,-3.0,9.0,-0.61,1.88,0.64,555.93,573.52,695.0,469.0
+2026-12-15,SGIC,Sanima GIC Insurance Limited,Non-Life Insurance,,373.0,373.0,368.0,369.7,369.7,0.0,0.0,369.59,4613.0,371.0,1704908.7,43,-1.3,5.0,-0.35,1.36,0.03,421.09,442.55,538.5,366.6
+2026-12-15,SICL,Shikhar Insurance Company Limited,Non-Life Insurance,,510.0,518.0,510.0,515.0,515.0,0.0,0.0,511.89,4009.0,520.0,2052178.6,49,-5.0,8.0,-0.96,1.57,0.6,575.12,595.19,690.0,498.0
+2026-12-15,SPIL,Siddhartha Premier Insurance Limited,Non-Life Insurance,,565.0,571.8,556.0,568.0,568.0,0.0,0.0,559.99,15250.0,568.0,8539831.4,58,0.0,15.8,0.0,2.84,1.41,646.95,671.56,770.7,543.2
+2026-12-15,UAIL,United Ajod Insurance Limited,Non-Life Insurance,,352.3,354.8,351.0,353.0,353.0,0.0,0.0,351.75,7035.0,354.0,2474581.0,77,-1.0,3.8,-0.28,1.08,0.35,402.79,422.1,519.1,345.0
