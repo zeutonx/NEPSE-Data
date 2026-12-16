@@ -728,4 +728,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-09,SNLI,Sun Nepal Life Insurance Company Limited,Life Insurance,410.0,415.0,409.9,411.0,0.0,8879.0,3645878.4,,,,,,32.22,411.0,0.0,0.0,410.62,411.0,158,0.0,5.1,1.24,0.09,419.57,434.22,521.2,375.0
 2026-12-10,SNLI,Sun Nepal Life Insurance Company Limited,Life Insurance,411.0,418.0,411.0,415.5,1.09,5771.0,2392252.1,,,,,,38.54,415.5,0.0,0.0,414.53,411.0,157,4.5,7.0,1.7,0.23,419.2,433.95,521.2,375.0
 2026-12-11,SNLI,Sun Nepal Life Insurance Company Limited,Life Insurance,415.0,415.9,411.6,414.1,-0.34,8008.0,3315593.6,,,,,,36.12,414.1,0.0,0.0,414.04,415.5,133,-1.4,4.3,1.04,0.02,418.86,433.64,521.2,375.0
-2026-12-15,SNLI,Sun Nepal Life Insurance Company Limited,Life Insurance,410.0,419.0,408.2,411.0,-0.1,12520.0,5165504.7,,,,,,,411.0,0.0,0.0,412.58,411.4,169,-0.4,10.8,2.65,-0.38,418.23,432.68,521.2,375.0
+2026-12-15,SNLI,Sun Nepal Life Insurance Company Limited,Life Insurance,410.0,419.0,408.2,411.0,-0.1,12520.0,5165504.7,,,,,,38.28,411.0,0.0,0.0,412.58,411.4,169,-0.4,10.8,2.65,-0.38,418.23,432.68,521.2,375.0
