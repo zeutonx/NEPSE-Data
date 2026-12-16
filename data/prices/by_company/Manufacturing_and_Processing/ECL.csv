@@ -90,3 +90,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-10,ECL,Everest Colour Limited,Manufacturing and Processing,928.0,976.9,928.0,972.5,4.8,14188.0,13558876.8,,,,,,32.53,972.5,0.0,0.0,955.66,928.0,246,44.5,48.9,5.27,1.73,0.0,0.0,1980.0,296.6
 2026-12-11,ECL,Everest Colour Limited,Manufacturing and Processing,924.0,1010.0,924.0,968.6,-0.4,5988.0,5708743.1,,,,,,30.89,968.6,0.0,0.0,953.36,972.5,141,-3.9,86.0,9.31,1.57,0.0,0.0,1980.0,296.6
 2026-12-15,ECL,Everest Colour Limited,Manufacturing and Processing,905.1,925.0,905.1,921.0,-0.65,4800.0,4400812.6,,,,,,30.05,921.0,0.0,0.0,916.84,927.0,78,-6.0,19.9,2.2,0.45,0.0,0.0,1980.0,296.6
+2026-12-16,ECL,Everest Colour Limited,Manufacturing and Processing,911.0,954.6,902.0,954.6,3.65,8813.0,8121203.6,,,,,,34.74,954.6,0.0,0.0,921.5,921.0,140,33.6,52.6,5.83,3.47,0.0,0.0,1980.0,296.6
