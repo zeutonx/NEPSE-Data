@@ -985,3 +985,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-15,USHEC,Upper Solu Hydro Electric Company Limited,Hydropower,529.0,530.0,521.0,530.0,0.0,10142.0,5332047.8,,,,,,21.91,530.0,0.0,0.0,525.74,530.0,73,0.0,9.0,1.73,0.8,504.99,503.61,552.0,450.0
 2026-12-16,USHEC,Upper Solu Hydro Electric Company Limited,Hydropower,530.0,535.0,526.5,534.0,0.75,20898.0,11117522.2,,,,,,26.33,534.0,0.0,0.0,531.99,530.0,67,4.0,8.5,1.61,0.38,505.2,503.86,552.0,450.0
 2026-12-17,USHEC,Upper Solu Hydro Electric Company Limited,Hydropower,539.0,539.0,523.0,523.0,-2.06,7320.0,3855402.6,,,,,,21.37,523.0,0.0,0.0,526.69,534.0,53,-11.0,16.0,3.06,-0.71,505.28,504.0,552.0,450.0
+2026-12-18,USHEC,Upper Solu Hydro Electric Company Limited,Hydropower,523.0,534.7,518.3,534.7,2.24,3807.0,2002350.5,,,,,,21.38,534.7,0.0,0.0,525.97,523.0,36,11.7,16.4,3.16,1.63,505.44,504.2,552.0,450.0

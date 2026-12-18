@@ -1,0 +1,6 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-18,HIDCLP,Hydroelectricity Investment and Development Company Limited Promoter Share,Promoter Share,33.55,182.5,183.2,181.5,183.0,183.0,0.0,0.0,182.4,35981.0,182.8,6563003.3,76,0.2,1.7,0.11,0.94,0.33,188.01,194.75,230.6,174.4
+2026-12-18,NIMBPO,Nepal Investment Mega Bank Ltd. Promoter Share,Promoter Share,34.41,158.0,164.9,158.0,164.0,164.0,0.0,0.0,163.95,12684.0,160.1,2079499.6,15,3.9,6.9,2.44,4.37,0.03,147.97,151.12,174.9,134.1
+2026-12-18,PROFLP,Progressive Finance Limited Promoter Share,Promoter Share,38.32,204.0,204.0,204.0,204.0,204.0,0.0,0.0,204.0,49898.0,204.0,10179192.0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,255.8,204.0
+2026-12-18,RBCLPO,Rastriya Beema Company Limited Promoter Share,Promoter Share,16.12,11410.0,11410.0,11410.0,11410.0,11410.0,0.0,0.0,11410.0,30.0,11402.0,342300.0,2,8.0,0.0,0.07,0.0,0.0,11721.7,11799.92,13420.9,10501.0
+2026-12-18,SLBBLP,Swarojgar Laghubitta Bittiya Sanstha Limited Promoter Share,Promoter Share,38.32,443.0,443.0,443.0,443.0,443.0,0.0,0.0,443.0,31216.0,443.0,13828688.0,2,0.0,0.0,0.0,0.0,0.0,0.0,0.0,463.0,443.0

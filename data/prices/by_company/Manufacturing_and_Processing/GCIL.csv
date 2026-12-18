@@ -756,3 +756,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-15,GCIL,Ghorahi Cement Industry Limited,Manufacturing and Processing,333.0,336.0,332.0,335.0,0.6,37983.0,12651317.4,,,,,,41.02,335.0,0.0,0.0,333.08,333.0,136,2.0,4.0,1.2,0.57,363.28,386.36,489.9,315.5
 2026-12-16,GCIL,Ghorahi Cement Industry Limited,Manufacturing and Processing,335.0,337.0,331.8,334.9,-0.03,17193.0,5738831.1,,,,,,33.15,334.9,0.0,0.0,333.79,335.0,118,-0.1,5.2,1.57,0.33,362.63,385.78,489.9,315.5
 2026-12-17,GCIL,Ghorahi Cement Industry Limited,Manufacturing and Processing,334.0,335.0,333.0,334.4,-0.15,39647.0,13232453.3,,,,,,38.03,334.4,0.0,0.0,333.76,334.9,152,-0.5,2.0,0.6,0.19,362.08,385.15,489.9,315.5
+2026-12-18,GCIL,Ghorahi Cement Industry Limited,Manufacturing and Processing,334.0,336.0,333.0,334.7,0.09,33042.0,11068381.0,,,,,,39.51,334.7,0.0,0.0,334.98,334.4,132,0.3,3.0,0.9,-0.08,361.63,384.56,489.9,315.5

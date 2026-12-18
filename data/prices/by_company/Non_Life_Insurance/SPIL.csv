@@ -845,3 +845,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-15,SPIL,Siddhartha Premier Insurance Limited,Non-Life Insurance,565.0,571.8,556.0,568.0,0.0,15250.0,8539831.4,,,,,,32.47,568.0,0.0,0.0,559.99,568.0,58,0.0,15.8,2.84,1.41,646.95,671.56,770.7,543.2
 2026-12-16,SPIL,Siddhartha Premier Insurance Limited,Non-Life Insurance,567.0,584.8,556.0,572.0,0.7,2726.0,1537769.1,,,,,,30.2,572.0,0.0,0.0,564.11,568.0,37,4.0,28.8,5.18,1.38,645.6,670.68,770.7,543.2
 2026-12-17,SPIL,Siddhartha Premier Insurance Limited,Non-Life Insurance,572.0,572.0,560.0,560.0,-2.1,428.0,241413.7,,,,,,25.87,560.0,0.0,0.0,564.05,572.0,13,-12.0,12.0,2.14,-0.72,644.18,669.73,770.7,543.2
+2026-12-18,SPIL,Siddhartha Premier Insurance Limited,Non-Life Insurance,560.0,566.9,555.0,555.0,-0.89,6269.0,3497318.9,,,,,,28.86,555.0,0.0,0.0,557.88,560.0,33,-5.0,11.9,2.14,-0.52,642.72,668.74,770.7,543.2
