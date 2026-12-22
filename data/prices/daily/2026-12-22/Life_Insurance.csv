@@ -1,0 +1,15 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-22,ALICL,Asian Life Insurance Company Limited,Life Insurance,35.25,412.1,416.0,411.6,415.0,415.0,0.0,0.0,413.21,10291.0,413.0,4252321.8,49,2.0,4.4,0.48,1.07,0.43,423.65,435.94,505.0,381.4
+2026-12-22,CLI,Citizen Life Insurance Company Limited,Life Insurance,38.14,420.0,420.0,416.1,418.9,418.9,0.0,0.0,418.12,6920.0,420.0,2893378.5,115,-1.1,3.9,-0.26,0.94,0.19,436.07,445.07,522.0,409.0
+2026-12-22,CREST,Crest Micro Life Insurance Limited,Life Insurance,27.52,810.0,819.9,768.0,794.0,794.0,0.0,0.0,782.21,13684.0,817.0,10703811.6,207,-23.0,51.9,-2.82,6.76,1.48,1096.7,1146.24,1588.0,768.0
+2026-12-22,GMLI,Guardian Micro Life Insurance Limited,Life Insurance,29.11,750.0,767.8,731.6,750.0,750.0,0.0,0.0,742.55,723.0,762.9,536862.5,34,-12.9,36.2,-1.69,4.95,0.99,1002.99,1145.93,1949.0,731.6
+2026-12-22,HLI,Himalayan Life Insurance Limited,Life Insurance,31.61,285.0,286.0,283.0,285.2,285.2,0.0,0.0,284.59,18386.0,284.0,5232492.9,130,1.2,3.0,0.42,1.06,0.21,308.78,323.49,412.9,283.0
+2026-12-22,ILI,IME Life Insurance Company Limited,Life Insurance,33.42,422.0,425.0,416.2,421.1,421.1,0.0,0.0,419.85,13404.0,420.9,5627658.7,163,0.2,8.8,0.05,2.11,0.3,422.21,429.15,483.0,396.3
+2026-12-22,LICN,Life Insurance Corporation Nepal Limited,Life Insurance,30.89,775.0,775.0,765.0,767.5,767.5,0.0,0.0,766.9,10894.0,771.0,8354600.5,69,-3.5,10.0,-0.45,1.31,0.08,785.72,799.38,910.0,741.5
+2026-12-22,NLIC,Nepal Life Insurance Company Limited,Life Insurance,40.14,713.0,713.0,708.0,713.0,713.0,0.0,0.0,709.83,15507.0,707.8,11007291.7,102,5.2,5.0,0.73,0.71,0.44,732.3,747.29,856.0,680.5
+2026-12-22,NLICL,National Life Insurance Company Limited,Life Insurance,26.59,550.1,553.9,548.9,553.9,553.9,0.0,0.0,550.58,11271.0,549.0,6205620.4,61,4.9,5.0,0.89,0.91,0.6,570.18,577.6,638.9,538.4
+2026-12-22,PMLI,Prabhu Mahalaxmi Life Insurance Company Limited,Life Insurance,31.27,360.1,370.0,360.1,370.0,370.0,0.0,0.0,365.45,17919.0,362.0,6548550.6,107,8.0,9.9,2.21,2.75,1.23,418.87,438.14,543.6,346.7
+2026-12-22,RNLI,Reliable Nepal Life Insurance Limited,Life Insurance,29.81,433.6,435.0,429.0,432.0,432.0,0.0,0.0,430.21,47068.0,434.0,20249168.2,195,-2.0,6.0,-0.46,1.4,0.41,440.61,449.99,520.2,402.0
+2026-12-22,SJLIC,SuryaJyoti Life Insurance Company Limited,Life Insurance,27.13,419.0,424.0,419.0,419.0,419.0,0.0,0.0,419.77,9922.0,419.0,4164919.3,108,0.0,5.0,0.0,1.19,-0.18,418.51,425.41,485.0,386.0
+2026-12-22,SNLI,Sun Nepal Life Insurance Company Limited,Life Insurance,41.51,409.0,417.0,408.4,417.0,417.0,0.0,0.0,414.03,12023.0,411.4,4977911.3,188,5.6,8.6,1.36,2.11,0.71,416.79,430.73,514.5,375.0
+2026-12-22,SRLI,Sanima Reliance Life Insurance Limited,Life Insurance,35.33,362.0,367.0,360.3,367.0,367.0,0.0,0.0,363.57,9424.0,365.0,3426322.6,108,2.0,6.7,0.55,1.86,0.93,373.6,381.77,437.7,348.0

@@ -803,3 +803,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-17,BEDC,Bhugol Energy Development Company Limited,Hydropower,290.0,292.0,286.0,290.9,-0.03,7830.0,2255222.0,,,,,,30.81,290.9,0.0,0.0,288.02,291.0,42,-0.1,6.0,2.1,0.99,310.98,347.2,561.0,270.0
 2026-12-18,BEDC,Bhugol Energy Development Company Limited,Hydropower,276.4,294.0,276.4,288.0,-1.0,3940.0,1136003.2,,,,,,27.95,288.0,0.0,0.0,288.33,290.9,36,-2.9,17.6,6.37,-0.11,310.39,345.8,561.0,270.0
 2026-12-21,BEDC,Bhugol Energy Development Company Limited,Hydropower,288.0,290.0,285.5,289.9,0.66,3464.0,1000323.5,,,,,,35.24,289.9,0.0,0.0,288.78,288.0,37,1.9,4.5,1.58,0.39,309.78,344.45,561.0,270.0
+2026-12-22,BEDC,Bhugol Energy Development Company Limited,Hydropower,288.0,288.0,285.1,287.9,-0.69,5530.0,1587236.3,,,,,,33.95,287.9,0.0,0.0,287.02,289.9,41,-2.0,2.9,1.02,0.3,309.04,343.06,561.0,270.0
