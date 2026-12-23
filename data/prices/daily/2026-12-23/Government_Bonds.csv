@@ -1,0 +1,2 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-23,JBBD87,Jyoti Bikash Bank Bond 2087,Government Bonds,37.55,1180.0,1180.0,1180.0,1180.0,1180.0,0.0,0.0,1180.0,75.0,1180.0,88500.0,2,0.0,0.0,0.0,0.0,0.0,1127.36,1108.15,1208.0,1100.1

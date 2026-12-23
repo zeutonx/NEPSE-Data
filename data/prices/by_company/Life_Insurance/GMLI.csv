@@ -421,3 +421,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-18,GMLI,Guardian Micro Life Insurance Limited,Life Insurance,797.9,797.9,751.0,771.6,-0.41,950.0,719111.0,,,,,,31.32,771.6,0.0,0.0,756.96,774.8,34,-3.2,46.9,6.25,1.9,1012.01,1156.86,1949.0,751.0
 2026-12-21,GMLI,Guardian Micro Life Insurance Limited,Life Insurance,788.0,788.0,750.0,762.9,-1.13,372.0,281051.8,,,,,,29.22,762.9,0.0,0.0,755.52,771.6,23,-8.7,38.0,5.07,0.97,1007.54,1151.45,1949.0,750.0
 2026-12-22,GMLI,Guardian Micro Life Insurance Limited,Life Insurance,750.0,767.8,731.6,750.0,-1.69,723.0,536862.5,,,,,,29.11,750.0,0.0,0.0,742.55,762.9,34,-12.9,36.2,4.95,0.99,1002.99,1145.93,1949.0,731.6
+2026-12-23,GMLI,Guardian Micro Life Insurance Limited,Life Insurance,760.0,760.0,730.0,743.0,-0.93,808.0,594301.1,,,,,,29.04,743.0,0.0,0.0,735.52,750.0,37,-7.0,30.0,4.11,1.01,998.39,1140.3,1949.0,730.0
