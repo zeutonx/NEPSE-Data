@@ -387,3 +387,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-22,NMIC,Nepal Micro Insurance Company Limited,Non-Life Insurance,647.6,662.0,647.6,662.0,-0.42,500.0,328031.0,,,,,,30.77,662.0,0.0,0.0,656.06,664.8,32,-2.8,14.4,2.22,0.9,829.81,926.48,1525.0,641.3
 2026-12-23,NMIC,Nepal Micro Insurance Company Limited,Non-Life Insurance,651.0,655.0,651.0,655.0,-1.06,903.0,589580.0,,,,,,31.07,655.0,0.0,0.0,652.91,662.0,34,-7.0,4.0,0.61,0.32,826.71,922.63,1525.0,641.3
 2026-12-28,NMIC,Nepal Micro Insurance Company Limited,Non-Life Insurance,651.2,655.0,630.1,643.0,-1.83,3313.0,2114311.0,,,,,,31.75,643.0,0.0,0.0,638.19,655.0,77,-12.0,24.9,3.95,0.75,823.61,918.62,1525.0,630.1
+2026-12-29,NMIC,Nepal Micro Insurance Company Limited,Non-Life Insurance,635.0,636.0,613.5,623.9,-2.97,2253.0,1404747.7,,,,,,29.16,623.9,0.0,0.0,623.5,643.0,67,-19.1,22.5,3.67,0.06,820.33,914.56,1525.0,613.5

@@ -1,0 +1,17 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-29,BNT,Bottlers Nepal (Terai) Limited,Manufacturing and Processing,23.07,11666.0,11666.0,11500.0,11570.0,11570.0,0.0,0.0,11536.87,140.0,11735.0,1615162.0,13,-165.0,166.0,-1.41,1.44,0.29,11895.09,11848.97,13596.0,11000.5
+2026-12-29,ECL,Everest Colour Limited,Manufacturing and Processing,33.51,905.0,918.0,880.0,900.0,900.0,0.0,0.0,896.04,10266.0,918.0,9198727.3,115,-18.0,38.0,-1.96,4.32,0.44,0.0,0.0,1980.0,296.6
+2026-12-29,GCIL,Ghorahi Cement Industry Limited,Manufacturing and Processing,24.23,327.0,328.0,322.3,323.3,323.3,0.0,0.0,324.34,30004.0,327.0,9731395.4,195,-3.7,5.7,-1.13,1.77,-0.32,359.44,381.09,489.9,315.5
+2026-12-29,HDL,Himalayan Distillery Limited,Manufacturing and Processing,32.06,1305.0,1305.0,1291.0,1291.2,1291.2,0.0,0.0,1295.98,36324.0,1299.0,47075253.8,458,-7.8,14.0,-0.6,1.08,-0.37,1235.3,1212.16,1413.1,1097.6
+2026-12-29,OMPL,Om Megashree Pharmaceuticals Limited,Manufacturing and Processing,26.49,591.0,600.9,580.7,580.7,580.7,0.0,0.0,589.64,2218.0,597.0,1307814.0,51,-16.3,20.2,-2.73,3.48,-1.54,837.62,957.0,1575.9,576.5
+2026-12-29,PCIL,Palpa Cements Industries Limited,Manufacturing and Processing,38.21,501.0,511.9,497.0,511.9,511.9,0.0,0.0,502.7,9290.0,506.0,4670093.5,300,5.9,14.9,1.17,3.0,1.8,604.18,0.0,1280.0,300.0
+2026-12-29,RSML,Reliance Spinning Mills Limited,Manufacturing and Processing,34.39,2610.0,2640.0,2603.0,2617.0,2617.0,0.0,0.0,2613.5,27262.0,2639.0,71249304.7,260,-22.0,37.0,-0.83,1.42,0.13,2842.56,3108.57,5049.0,300.0
+2026-12-29,SAGAR,Sagar Distillery Limited,Manufacturing and Processing,26.88,1348.6,1350.0,1331.0,1340.0,1340.0,0.0,0.0,1335.09,767.0,1335.1,1024012.0,29,4.9,19.0,0.37,1.43,0.37,1564.06,1632.59,2439.0,1318.0
+2026-12-29,SAIL,Shreenagar Agritech Industries Limited,Manufacturing and Processing,29.19,745.0,760.0,745.0,750.9,750.9,0.0,0.0,752.23,6195.0,755.0,4660074.3,119,-4.1,15.0,-0.54,2.01,-0.18,945.55,1021.94,1690.0,740.0
+2026-12-29,SAPIL,Sarvottam Paints Industries Limited,Manufacturing and Processing,24.4,800.0,820.0,761.0,789.0,789.0,0.0,0.0,777.33,8514.0,814.9,6618160.6,160,-25.9,59.0,-3.18,7.75,1.48,0.0,0.0,1604.0,300.0
+2026-12-29,SARBTM,Sarbottam Cement Limited,Manufacturing and Processing,36.61,652.0,659.0,650.0,650.1,650.1,0.0,0.0,655.5,19411.0,652.0,12723821.5,63,-1.9,9.0,-0.29,1.38,-0.83,784.01,807.94,942.4,650.0
+2026-12-29,SHIVM,Shivam Cements Limited,Manufacturing and Processing,30.1,570.0,572.5,561.0,561.0,561.0,0.0,0.0,565.91,54561.0,569.0,30876701.5,333,-8.0,11.5,-1.41,2.05,-0.88,654.58,661.47,737.1,561.0
+2026-12-29,SONA,Sonapur Minerals and Oil Limited,Manufacturing and Processing,29.55,405.0,408.0,402.1,407.8,407.8,0.0,0.0,404.87,7605.0,403.0,3079012.6,137,4.8,5.9,1.19,1.47,0.72,419.75,428.9,510.0,380.0
+2026-12-29,SOPL,Sopan Pharmaceuticals Limited,Manufacturing and Processing,26.12,510.0,511.0,500.3,503.0,503.0,0.0,0.0,505.8,9375.0,514.8,4741916.2,247,-11.8,10.7,-2.29,2.14,-0.56,707.85,0.0,1217.0,276.5
+2026-12-29,SYPNL,SY Panel Nepal Limited,Manufacturing and Processing,30.48,1007.0,1060.0,1007.0,1024.0,1024.0,0.0,0.0,1026.01,21985.0,1060.0,22556902.3,377,-36.0,53.0,-3.4,5.26,-0.2,1273.43,1381.76,2255.9,800.0
+2026-12-29,UNL,Unilever Nepal Limited,Manufacturing and Processing,26.61,46801.0,46801.0,46801.0,46801.0,46801.0,0.0,0.0,46873.64,11.0,46800.0,515610.0,2,1.0,0.0,0.0,0.0,-0.16,47435.39,47248.41,49955.0,45501.0
