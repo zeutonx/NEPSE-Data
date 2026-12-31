@@ -740,3 +740,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-23,RNLI,Reliable Nepal Life Insurance Limited,Life Insurance,430.0,443.0,430.0,443.0,2.55,64056.0,27920126.3,,,,,,34.46,443.0,0.0,0.0,435.87,432.0,229,11.0,13.0,3.02,1.61,440.48,449.7,520.2,402.0
 2026-12-28,RNLI,Reliable Nepal Life Insurance Limited,Life Insurance,443.0,443.0,433.5,440.8,-0.5,14077.0,6162670.4,,,,,,40.2,440.8,0.0,0.0,437.78,443.0,181,-2.2,9.5,2.19,0.68,440.33,449.35,520.2,402.0
 2026-12-29,RNLI,Reliable Nepal Life Insurance Limited,Life Insurance,436.0,440.0,433.6,435.0,-1.32,38271.0,16685792.8,,,,,,43.56,435.0,0.0,0.0,435.99,440.8,234,-5.8,6.4,1.48,-0.23,440.13,448.98,520.2,402.0
+2026-12-31,RNLI,Reliable Nepal Life Insurance Limited,Life Insurance,434.5,439.7,434.5,439.0,0.92,7338.0,3202685.4,,,,,,23.16,439.0,0.0,0.0,436.45,435.0,162,4.0,5.2,1.2,0.58,439.96,448.64,520.2,402.0

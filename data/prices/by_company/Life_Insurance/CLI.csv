@@ -730,3 +730,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-23,CLI,Citizen Life Insurance Company Limited,Life Insurance,421.0,430.0,421.0,423.0,0.98,23516.0,10026716.3,,,,,,44.69,423.0,0.0,0.0,426.38,418.9,227,4.1,9.0,2.14,-0.8,435.82,444.7,511.0,409.0
 2026-12-28,CLI,Citizen Life Insurance Company Limited,Life Insurance,423.0,427.1,423.0,427.0,0.95,12567.0,5344682.7,,,,,,43.25,427.0,0.0,0.0,425.3,423.0,197,4.0,4.1,0.97,0.4,435.61,444.29,511.0,409.0
 2026-12-29,CLI,Citizen Life Insurance Company Limited,Life Insurance,427.0,431.9,425.3,429.0,0.47,16815.0,7222518.9,,,,,,45.69,429.0,0.0,0.0,429.53,427.0,174,2.0,6.6,1.55,-0.12,435.42,443.89,511.0,409.0
+2026-12-31,CLI,Citizen Life Insurance Company Limited,Life Insurance,429.0,430.0,424.5,428.4,-0.14,10400.0,4433348.4,,,,,,42.74,428.4,0.0,0.0,426.28,429.0,164,-0.6,5.5,1.3,0.49,435.23,443.5,511.0,409.0

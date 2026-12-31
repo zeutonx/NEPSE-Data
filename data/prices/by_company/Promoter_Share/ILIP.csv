@@ -1,0 +1,2 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-31,ILIP,IME Life Insurance Company Limited Promoter,Promoter Share,21.96,233.0,233.0,233.0,233.0,233.0,0.0,0.0,233.0,62500.0,0.0,14562500.0,4,233.0,0.0,0.0,0.0,0.0,0.0,0.0,233.0,233.0

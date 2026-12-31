@@ -3710,3 +3710,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-23,ADBL,Agricultural Development Bank Limited,Commercial Bank,350.0,362.0,350.0,362.0,0.61,373123.0,133674404.8,,,,,,36.27,362.0,0.0,0.0,358.26,359.8,535,2.2,12.0,3.43,1.03,321.24,318.93,368.5,285.2
 2026-12-28,ADBL,Agricultural Development Bank Limited,Commercial Bank,344.0,369.0,344.0,369.0,1.93,410896.0,149571231.4,,,,,,44.64,369.0,0.0,0.0,364.01,362.0,619,7.0,25.0,7.27,1.35,321.74,319.15,369.0,286.0
 2026-12-29,ADBL,Agricultural Development Bank Limited,Commercial Bank,369.0,372.0,365.0,367.6,-0.38,562213.0,206631268.1,,,,,,41.88,367.6,0.0,0.0,367.53,369.0,462,-1.4,7.0,1.92,0.02,322.23,319.36,372.0,288.3
+2026-12-31,ADBL,Agricultural Development Bank Limited,Commercial Bank,368.0,368.0,362.5,363.7,-1.06,133164.0,48488075.8,,,,,,33.44,363.7,0.0,0.0,364.12,367.6,219,-3.9,5.5,1.52,-0.12,322.7,319.52,372.0,288.3

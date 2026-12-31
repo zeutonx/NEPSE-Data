@@ -1,0 +1,7 @@
+date,symbol,company_name,sector,confidence,open,high,low,close,ltp,close_ltp,close_ltp_pct,vwap,volume,prev_close,turnover,transactions,change,range,pct_change,range_pct,vwap_pct,avg_120d,avg_180d,week52_high,week52_low
+2026-12-31,HEIP,Himalayan Everest Insurance Limited Promoter,Promoter Share,30.3,291.2,300.2,283.3,300.2,300.2,0.0,0.0,290.85,2782.0,300.1,809138.6,11,0.1,16.9,0.03,5.97,3.12,322.03,322.59,378.0,283.3
+2026-12-31,HIDCLP,Hydroelectricity Investment and Development Company Limited Promoter Share,Promoter Share,35.88,177.0,179.0,176.0,176.0,176.0,0.0,0.0,177.21,146207.0,177.9,25908776.4,171,-1.9,3.0,-1.07,1.7,-0.69,187.11,193.28,230.6,176.0
+2026-12-31,ILIP,IME Life Insurance Company Limited Promoter,Promoter Share,21.96,233.0,233.0,233.0,233.0,233.0,0.0,0.0,233.0,62500.0,0.0,14562500.0,4,233.0,0.0,0.0,0.0,0.0,0.0,0.0,233.0,233.0
+2026-12-31,KBLPO,Kumari Bank Limited Promotor Share,Promoter Share,27.35,100.0,100.0,100.0,100.0,100.0,0.0,0.0,100.0,25154.0,100.0,2515400.0,3,0.0,0.0,0.0,0.0,0.0,106.62,112.97,105.0,97.0
+2026-12-31,NIMBPO,Nepal Investment Mega Bank Ltd. Promoter Share,Promoter Share,22.18,169.0,171.8,168.2,171.8,171.8,0.0,0.0,169.77,2210.0,166.7,375194.0,5,5.1,3.6,3.06,2.14,1.18,149.16,151.4,177.0,134.1
+2026-12-31,RBCLPO,Rastriya Beema Company Limited Promoter Share,Promoter Share,26.13,11170.0,11200.0,11011.0,11200.0,11200.0,0.0,0.0,11135.75,127.0,11350.0,1414240.0,6,-150.0,189.0,-1.32,1.72,0.57,11680.55,11784.15,13420.9,10501.0

@@ -819,3 +819,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-23,SRLI,Sanima Reliance Life Insurance Limited,Life Insurance,370.0,372.9,363.1,370.6,0.98,15501.0,5729394.2,,,,,,42.86,370.6,0.0,0.0,369.61,367.0,178,3.6,9.8,2.7,0.27,373.43,381.52,437.7,348.0
 2026-12-28,SRLI,Sanima Reliance Life Insurance Limited,Life Insurance,359.6,379.0,359.6,372.1,0.4,22370.0,8288710.1,,,,,,43.67,372.1,0.0,0.0,370.53,370.6,222,1.5,19.4,5.39,0.42,373.28,381.2,437.7,348.0
 2026-12-29,SRLI,Sanima Reliance Life Insurance Limited,Life Insurance,370.1,375.0,370.1,374.8,0.73,20132.0,7519016.6,,,,,,44.44,374.8,0.0,0.0,373.49,372.1,173,2.7,4.9,1.32,0.35,373.16,380.89,437.7,348.0
+2026-12-31,SRLI,Sanima Reliance Life Insurance Limited,Life Insurance,371.0,375.0,371.0,374.9,0.03,29945.0,11169582.0,,,,,,46.58,374.9,0.0,0.0,373.0,374.8,181,0.1,4.0,1.08,0.51,373.04,380.61,437.7,348.0
