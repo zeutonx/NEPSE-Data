@@ -250,3 +250,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-28,SAIL,Shreenagar Agritech Industries Limited,Manufacturing and Processing,770.1,780.0,749.0,755.0,-3.58,10782.0,8135946.1,,,,,,28.88,755.0,0.0,0.0,754.59,783.0,169,-28.0,31.0,4.14,0.05,947.74,1025.07,1690.0,740.0
 2026-12-29,SAIL,Shreenagar Agritech Industries Limited,Manufacturing and Processing,745.0,760.0,745.0,750.9,-0.54,6195.0,4660074.3,,,,,,29.19,750.9,0.0,0.0,752.23,755.0,119,-4.1,15.0,2.01,-0.18,945.55,1021.94,1690.0,740.0
 2026-12-31,SAIL,Shreenagar Agritech Industries Limited,Manufacturing and Processing,750.0,770.0,715.0,719.9,-4.13,14900.0,10936462.4,,,,,,31.27,719.9,0.0,0.0,733.99,750.9,170,-31.0,55.0,7.69,-1.96,942.96,1018.53,1690.0,715.0
+2027-01-01,SAIL,Shreenagar Agritech Industries Limited,Manufacturing and Processing,703.1,738.0,703.0,725.0,0.71,11217.0,8112773.9,,,,,,29.66,725.0,0.0,0.0,723.26,719.9,132,5.1,35.0,4.98,0.24,940.66,1015.01,1690.0,703.0

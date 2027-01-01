@@ -824,3 +824,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-28,SALICO,Sagarmatha Lumbini Insurance Company Limited,Non-Life Insurance,480.0,483.5,475.0,483.5,-0.31,1814.0,864396.0,,,,,,21.08,483.5,0.0,0.0,476.51,485.0,25,-1.5,8.5,1.79,1.44,547.71,568.3,695.0,469.0
 2026-12-29,SALICO,Sagarmatha Lumbini Insurance Company Limited,Non-Life Insurance,489.9,490.0,482.0,483.1,-0.08,1577.0,768566.1,,,,,,21.45,483.1,0.0,0.0,487.36,483.5,17,-0.4,8.0,1.66,-0.88,546.59,567.4,695.0,469.0
 2026-12-31,SALICO,Sagarmatha Lumbini Insurance Company Limited,Non-Life Insurance,481.0,481.0,472.0,479.9,-0.66,3672.0,1748220.8,,,,,,24.53,479.9,0.0,0.0,476.09,483.1,31,-3.2,9.0,1.91,0.79,545.46,566.52,695.0,469.0
+2027-01-01,SALICO,Sagarmatha Lumbini Insurance Company Limited,Non-Life Insurance,482.8,482.8,470.0,481.9,0.42,5949.0,2830519.0,,,,,,25.95,481.9,0.0,0.0,475.8,479.9,39,2.0,12.8,2.72,1.27,544.45,565.64,695.0,469.0

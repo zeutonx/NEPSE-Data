@@ -3349,3 +3349,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-28,NLICL,National Life Insurance Company Limited,Life Insurance,559.0,573.0,543.1,567.9,3.24,109529.0,61200344.1,,,,,,46.48,567.9,0.0,0.0,558.76,550.1,387,17.8,29.9,5.51,1.61,569.84,576.85,638.9,538.4
 2026-12-29,NLICL,National Life Insurance Company Limited,Life Insurance,568.0,575.0,567.9,575.0,1.25,35661.0,20382125.8,,,,,,44.16,575.0,0.0,0.0,571.55,567.9,166,7.1,7.1,1.25,0.6,569.78,576.57,638.9,538.4
 2026-12-31,NLICL,National Life Insurance Company Limited,Life Insurance,577.4,579.0,574.0,575.5,0.09,85213.0,49069754.7,,,,,,46.96,575.5,0.0,0.0,575.85,575.0,259,0.5,5.0,0.87,-0.06,569.74,576.3,638.9,538.4
+2027-01-01,NLICL,National Life Insurance Company Limited,Life Insurance,575.0,577.0,570.1,577.0,0.26,54610.0,31360572.0,,,,,,43.74,577.0,0.0,0.0,574.26,575.5,273,1.5,6.9,1.21,0.47,569.77,576.08,638.9,538.4

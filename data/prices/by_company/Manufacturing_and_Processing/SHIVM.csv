@@ -1764,3 +1764,4 @@ date,symbol,company_name,sector,open,high,low,close,pct_change,volume,turnover,a
 2026-12-28,SHIVM,Shivam Cements Limited,Manufacturing and Processing,579.0,579.0,565.0,569.0,-1.73,88366.0,50280373.0,,,,,,23.89,569.0,0.0,0.0,569.0,579.0,368,-10.0,14.0,2.48,0.0,655.27,662.35,737.1,565.0
 2026-12-29,SHIVM,Shivam Cements Limited,Manufacturing and Processing,570.0,572.5,561.0,561.0,-1.41,54561.0,30876701.5,,,,,,30.1,561.0,0.0,0.0,565.91,569.0,333,-8.0,11.5,2.05,-0.88,654.58,661.47,737.1,561.0
 2026-12-31,SHIVM,Shivam Cements Limited,Manufacturing and Processing,561.0,563.0,555.0,555.0,-1.07,59504.0,33245923.5,,,,,,31.19,555.0,0.0,0.0,558.72,561.0,334,-6.0,8.0,1.44,-0.67,653.82,660.6,737.1,555.0
+2027-01-01,SHIVM,Shivam Cements Limited,Manufacturing and Processing,555.0,563.2,552.3,555.2,0.04,34935.0,19481451.3,,,,,,29.0,555.2,0.0,0.0,557.65,555.0,231,0.2,10.9,1.97,-0.44,653.16,659.81,737.1,552.3
